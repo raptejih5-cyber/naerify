@@ -1,0 +1,22 @@
+NAERIFY - FILE PWA
+
+Unggah isi folder ZIP ini ke folder utama (root) repository GitHub Pages Naerify.
+Jangan hapus index.html yang sudah ada.
+
+Setelah file diunggah, buka index.html di GitHub lalu:
+1. Di dalam <head>, tepat sebelum </head>, tambahkan:
+<link rel="manifest" href="/naerify/manifest.webmanifest">
+<link rel="icon" href="/naerify/icons/icon-192.png" type="image/png">
+
+2. Tepat sebelum </body>, tambahkan:
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/naerify/sw.js'));
+}
+</script>
+
+3. Simpan perubahan dengan Commit changes.
+
+Alamat aplikasi: https://raptejih5-cyber.github.io/naerify/
+Setelah itu buka alamat tersebut di Chrome Android dan cek menu titik tiga > Install app / Tambahkan ke layar utama.
+Paket ini menyiapkan PWA; belum merupakan file APK.

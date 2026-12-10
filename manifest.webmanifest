@@ -1,0 +1,14 @@
+{
+  "name": "Naerify",
+  "short_name": "Naerify",
+  "description": "Temukan dan putar musik legal dari Jamendo.",
+  "start_url": "/naerify/",
+  "scope": "/naerify/",
+  "display": "standalone",
+  "background_color": "#101014",
+  "theme_color": "#101014",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
